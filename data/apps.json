@@ -1,0 +1,15 @@
+[
+  { "id": "simplygo", "name": "SimplyGo", "category": "Fares and payments", "keywords": ["SimplyGo", "Simply Go"] },
+  { "id": "grab", "name": "Grab", "category": "Ride-hailing", "keywords": ["Grab"], "case_sensitive": true },
+  { "id": "gojek", "name": "Gojek", "category": "Ride-hailing", "keywords": ["Gojek"] },
+  { "id": "tada", "name": "TADA", "category": "Ride-hailing", "keywords": ["TADA"], "case_sensitive": true },
+  { "id": "ryde", "name": "Ryde", "category": "Ride-hailing", "keywords": ["Ryde"], "case_sensitive": true },
+  { "id": "zig", "name": "CDG Zig", "category": "Ride-hailing", "keywords": ["CDG Zig", "Zig app"] },
+  { "id": "mytransport", "name": "MyTransport.SG", "category": "Journey planning", "keywords": ["MyTransport.SG", "MyTransport"] },
+  { "id": "citymapper", "name": "Citymapper", "category": "Journey planning", "keywords": ["Citymapper"] },
+  { "id": "chargeplus", "name": "Charge+", "category": "EV charging", "keywords": ["Charge+"] },
+  { "id": "cdgenergy", "name": "CDG Energy", "category": "EV charging", "keywords": ["CDG Energy"] },
+  { "id": "shellrecharge", "name": "Shell Recharge", "category": "EV charging", "keywords": ["Shell Recharge"] },
+  { "id": "spmobility", "name": "SP Mobility", "category": "EV charging", "keywords": ["SP Mobility"] },
+  { "id": "parkingsg", "name": "Parking.sg", "category": "Parking", "keywords": ["Parking.sg"] }
+]

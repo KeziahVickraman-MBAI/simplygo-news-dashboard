@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Transport news watch</title>
+  <meta name="description" content="Daily Straits Times transport stories, checked for SimplyGo and other transport apps.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚉</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <h1>Transport news watch</h1>
+        <p>Straits Times transport stories, checked daily for SimplyGo and other transport apps.</p>
+      </div>
+      <div class="masthead-side">
+        <label class="search">
+          <span class="visually-hidden">Search all reports</span>
+          <input id="search" type="search" placeholder="Search all reports" autocomplete="off">
+        </label>
+        <p id="latest" class="latest" aria-live="polite"></p>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="rail" aria-label="Daily checks">
+      <a class="all-link" href="#simplygo" id="all-link">All SimplyGo mentions</a>
+      <ol class="line" id="line"></ol>
+      <p class="legend">
+        <span><i class="key key-go"></i>SimplyGo mentioned</span>
+        <span><i class="key key-app"></i>Other apps only</span>
+        <span><i class="key"></i>No app mentions</span>
+      </p>
+    </nav>
+    <main id="main" tabindex="-1">
+      <p class="loading">Loading reports…</p>
+    </main>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

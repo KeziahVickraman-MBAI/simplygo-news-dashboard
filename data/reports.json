@@ -1,0 +1,244 @@
+{
+  "generated_at": "2026-11-27T08:15:07+00:00",
+  "apps": [
+    {
+      "id": "simplygo",
+      "name": "SimplyGo",
+      "category": "Fares and payments"
+    },
+    {
+      "id": "grab",
+      "name": "Grab",
+      "category": "Ride-hailing",
+      "case_sensitive": true
+    },
+    {
+      "id": "gojek",
+      "name": "Gojek",
+      "category": "Ride-hailing"
+    },
+    {
+      "id": "tada",
+      "name": "TADA",
+      "category": "Ride-hailing",
+      "case_sensitive": true
+    },
+    {
+      "id": "ryde",
+      "name": "Ryde",
+      "category": "Ride-hailing",
+      "case_sensitive": true
+    },
+    {
+      "id": "zig",
+      "name": "CDG Zig",
+      "category": "Ride-hailing"
+    },
+    {
+      "id": "mytransport",
+      "name": "MyTransport.SG",
+      "category": "Journey planning"
+    },
+    {
+      "id": "citymapper",
+      "name": "Citymapper",
+      "category": "Journey planning"
+    },
+    {
+      "id": "chargeplus",
+      "name": "Charge+",
+      "category": "EV charging"
+    },
+    {
+      "id": "cdgenergy",
+      "name": "CDG Energy",
+      "category": "EV charging"
+    },
+    {
+      "id": "shellrecharge",
+      "name": "Shell Recharge",
+      "category": "EV charging"
+    },
+    {
+      "id": "spmobility",
+      "name": "SP Mobility",
+      "category": "EV charging"
+    },
+    {
+      "id": "parkingsg",
+      "name": "Parking.sg",
+      "category": "Parking"
+    }
+  ],
+  "reports": [
+    {
+      "title": "ST Transport — SimplyGo — Top 10 — Friday 27 November 2026",
+      "header_date": "2026-11-27",
+      "checked": "The Straits Times, Singapore / Transport section, on 27 November 2026 at about 15:35 SGT.",
+      "checked_time": "15:35 SGT",
+      "coverage": "SimplyGo mentions first, then the most recent transport articles. Only one recent SimplyGo article was found in the transport section search. Older SimplyGo explainers from 2024 were not counted as recent news.",
+      "notes": "Dates are as stated in the article text or search listing. Where the page text did not show a publication date, this is stated as \"not shown\". No article was sent, booked or paid for. Source: straitstimes.com/singapore/transport, checked 27 November 2026.",
+      "highlight": [
+        {
+          "rank": 1,
+          "title": "Tesla opens chargers to other EVs in Singapore | SimplyGo rolls out search-and-pay",
+          "date_text": "not shown on page text; search listing showed last updated 33 days ago on 27 Nov 2026 (c. 25 Oct 2026)",
+          "date": "2026-10-25",
+          "date_approx": true,
+          "link": "https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay",
+          "summary": "",
+          "simplygo_text": "Yes — SimplyGo has made it easier for EV drivers to locate charging points and pay across six operators: Busways, Busways Public, G. Tech, City Energy Go, MNL Asia and EV Mobility. The feature was rolled out on its app in early October, covering over 1,100 charging points in 332 locations. Larger operators including Charge+, CDG Energy, Shell Recharge and SP Mobility are not on the SimplyGo platform. Tesla has also opened high-speed charging bays to all EV owners.",
+          "simplygo": true,
+          "simplygo_detail": "SimplyGo has made it easier for EV drivers to locate charging points and pay across six operators: Busways, Busways Public, G. Tech, City Energy Go, MNL Asia and EV Mobility. The feature was rolled out on its app in early October, covering over 1,100 charging points in 332 locations. Larger operators including Charge+, CDG Energy, Shell Recharge and SP Mobility are not on the SimplyGo platform. Tesla has also opened high-speed charging bays to all EV owners.",
+          "apps": [
+            "simplygo",
+            "chargeplus",
+            "cdgenergy",
+            "shellrecharge",
+            "spmobility"
+          ]
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "title": "Tesla opens chargers to other EVs in Singapore | SimplyGo rolls out search-and-pay",
+          "date_text": "not shown on page text; search listing showed last updated 33 days ago on 27 Nov 2026 (c. 25 Oct 2026)",
+          "date": "2026-10-25",
+          "date_approx": true,
+          "link": "https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay",
+          "summary": "Tesla opened its high-speed chargers to non-Tesla EVs, and SimplyGo added EV charging search and payment across six smaller operators.",
+          "simplygo_text": "Yes — see highlight above.",
+          "simplygo": true,
+          "simplygo_detail": "SimplyGo has made it easier for EV drivers to locate charging points and pay across six operators: Busways, Busways Public, G. Tech, City Energy Go, MNL Asia and EV Mobility. The feature was rolled out on its app in early October, covering over 1,100 charging points in 332 locations. Larger operators including Charge+, CDG Energy, Shell Recharge and SP Mobility are not on the SimplyGo platform. Tesla has also opened high-speed charging bays to all EV owners.",
+          "apps": [
+            "simplygo",
+            "chargeplus",
+            "cdgenergy",
+            "shellrecharge",
+            "spmobility"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "Hyundai EV recalled over unexpected braking in Singapore",
+          "date_text": "27 November 2026 (listed as updated 7 hours ago)",
+          "date": "2026-11-27",
+          "date_approx": false,
+          "link": "https://www.straitstimes.com/singapore/transport/hyundai-recalls-ev-model-in-singapore-due-to-faulty-braking-issue",
+          "summary": "Hyundai is recalling 86 Elexio EVs in Singapore after a fault that can cause unexpected braking. The fix will be available only from February 2027, and the cars cannot be driven until then. No accidents linked to the defect have been reported in Singapore.",
+          "simplygo_text": "No.",
+          "simplygo": false,
+          "simplygo_detail": "",
+          "apps": []
+        },
+        {
+          "rank": 3,
+          "title": "LTA launches 3D animated series on Singapore public transport for young children",
+          "date_text": "launched 24 November 2026",
+          "date": "2026-11-24",
+          "date_approx": false,
+          "link": "https://www.straitstimes.com/singapore/transport/lta-launches-3d-animated-series-on-singapore-public-transport-for-young-children",
+          "summary": "LTA launched Ride & Seek With Jay & Ella, a six-episode 3D animated series for children aged four to eight, to teach bus and train travel skills and gracious commuting. The first three episodes were available from 24 Nov.",
+          "simplygo_text": "No.",
+          "simplygo": false,
+          "simplygo_detail": "",
+          "apps": []
+        },
+        {
+          "rank": 4,
+          "title": "Joo Chiat's Shibuya-style scramble crossing welcomed by residents and businesses",
+          "date_text": "trial started 16 November 2026; reported 20 November 2026",
+          "date": "2026-11-20",
+          "date_approx": false,
+          "link": "https://www.straitstimes.com/singapore/transport/joo-chiats-shibuya-style-scramble-crossing-welcomed-by-residents-and-businesses",
+          "summary": "The three-month trial at Joo Chiat Road / East Coast Road lets pedestrians cross from all sides at once, including diagonally. Residents and businesses reported shorter waits and more visitors, though some road markings could be clearer.",
+          "simplygo_text": "No.",
+          "simplygo": false,
+          "simplygo_detail": "",
+          "apps": []
+        },
+        {
+          "rank": 5,
+          "title": "Work begins on largest extension of Tuas Port, with capacity set to grow further over next decade",
+          "date_text": "work began 20 November 2026",
+          "date": "2026-11-20",
+          "date_approx": false,
+          "link": "https://www.straitstimes.com/singapore/transport/work-begins-on-largest-extension-of-tuas-port-with-capacity-set-to-grow-further-over-next-decade",
+          "summary": "Work began on Finger Three, the third and largest Tuas Port extension, on nearly 400ha of reclaimed land. It will begin operations from 2028, with 21 mega berths, and be fully operational by the mid-2030s.",
+          "simplygo_text": "No.",
+          "simplygo": false,
+          "simplygo_detail": "",
+          "apps": []
+        },
+        {
+          "rank": 6,
+          "title": "126 deregistered vehicles impounded in 9-day crackdown as authorities ramp up enforcement",
+          "date_text": "crackdown 11–19 November 2026; LTA statement 20 November 2026",
+          "date": "2026-11-20",
+          "date_approx": false,
+          "link": "https://www.straitstimes.com/singapore/transport/126-deregistered-vehicles-impounded-in-9-day-crackdown-as-authorities-ramp-up-enforcement",
+          "summary": "126 deregistered vehicles were impounded in a nine-day blitz. Penalties have been tightened since 27 February, with first-time offenders facing a fine of up to $20,000, jail of up to two years, or both.",
+          "simplygo_text": "No.",
+          "simplygo": false,
+          "simplygo_detail": "",
+          "apps": []
+        },
+        {
+          "rank": 7,
+          "title": "MRT reliability dips in October; Circle Line worst",
+          "date_text": "LTA rail reliability report published 19 November 2026",
+          "date": "2026-11-19",
+          "date_approx": false,
+          "link": "https://www.straitstimes.com/singapore/transport/mrt-reliability-dipped-slightly-in-october-circle-line-had-worst-performance",
+          "summary": "MRT trains averaged 3.14 million train-km between delays of more than five minutes in the year to October 2026, down from an all-time high of 3.38 million, but still well above the one million target. The Circle Line fell to 1.97 million train-km; no line had a major delay over 30 minutes in October.",
+          "simplygo_text": "No.",
+          "simplygo": false,
+          "simplygo_detail": "",
+          "apps": []
+        },
+        {
+          "rank": 8,
+          "title": "New SBS Transit maintenance services aim to cut repair times for bus, rail parts from months to days",
+          "date_text": "launched 18 November 2026",
+          "date": "2026-11-18",
+          "date_approx": false,
+          "link": "https://www.straitstimes.com/singapore/transport/new-sbs-transit-maintenance-services-aim-to-cut-repair-times-for-bus-rail-parts-from-months-to-days",
+          "summary": "SBS Transit is rolling out in-house maintenance, repair and overhaul services with 12 partner firms. A faulty point machine that typically took six months to repair overseas can now be fixed in one to two weeks in Singapore.",
+          "simplygo_text": "No.",
+          "simplygo": false,
+          "simplygo_detail": "",
+          "apps": []
+        },
+        {
+          "rank": 9,
+          "title": "COE prices fall as Cat A stays above Cat B",
+          "date_text": "18 November 2026",
+          "date": "2026-11-18",
+          "date_approx": false,
+          "link": "https://www.straitstimes.com/singapore/transport/most-coe-prices-fall-cat-a-coe-is-down-6-4-but-still-costs-more-than-cat-b",
+          "summary": "Category A COE fell 6.4% to $130,100 from the all-time high of $139,001 on 4 Nov, but still cost more than Category B at $125,600. This is the sixth time in 2026 that Category A has cost more than Category B.",
+          "simplygo_text": "No.",
+          "simplygo": false,
+          "simplygo_detail": "",
+          "apps": []
+        },
+        {
+          "rank": 10,
+          "title": "ERP gantry removal works underway as part of transition to ERP 2",
+          "date_text": "LTA statement 18 November 2026",
+          "date": "2026-11-18",
+          "date_approx": false,
+          "link": "https://www.straitstimes.com/singapore/transport/erp-gantry-removal-under-way-amid-transition-to-satellite-based-charging-from-jan-1",
+          "summary": "Most ERP gantries will be removed or modified in stages by June 2027, with satellite-based ERP 2 charging from 1 January 2027. Of 95 gantries, 62 are no longer operational; the remaining 33 will be used for charging until 31 December 2026.",
+          "simplygo_text": "No.",
+          "simplygo": false,
+          "simplygo_detail": "",
+          "apps": []
+        }
+      ],
+      "date": "2026-11-27",
+      "source_file": "reports/2026-11-27.txt"
+    }
+  ]
+}
