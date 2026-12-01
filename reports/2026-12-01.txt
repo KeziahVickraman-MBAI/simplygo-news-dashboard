@@ -1,0 +1,72 @@
+ST Transport — SimplyGo — Top 10 — 1 December 2026
+Date covered: 4 August – 30 November 2026
+Checked: The Straits Times public transport pages (straitstimes.com), 1 December 2026, about 9.00am SGT. No sign-in, no paywall bypass. Summaries are from each headline, standfirst and visible opening text; article bodies beyond the opening paragraphs are paywalled.
+
+No Straits Times transport article was published in the last 24 hours (30 November 9.00am to 1 December 9.00am), so the list reaches back to 4 August 2026 to include the most recent SimplyGo mentions. The closest item is the Causeway contra-lane story, published 30 November at 8.35am, 25 minutes before the window. No Straits Times article dated 30 November afternoon or 1 December morning about the new road traffic laws taking effect on 1 December was found; the newest Straits Times articles on that topic are from 4 August 2026, when the laws were debated.
+
+SIMPLYGO HIGHLIGHT
+Four of the top 10 mention SimplyGo, but none is new: there was no SimplyGo article at all in November 2026. The most recent mention is from 23 November, when a bus engine fire in Braddell Road delayed eight bus services by up to 50 minutes, with the delay details sourced from a public transport status update on the SimplyGo app at 8.52pm. The most recent SimplyGo-centred article is from 25 October: SimplyGo rolled out search and payment for EV charging across six operators, covering more than 1,100 charging points at 332 locations. Older SimplyGo stories in the list are the August pre-peak discount glitch fix and the facial-recognition fare trial at Punggol Coast MRT station.
+
+TOP 10
+
+1. Bus catches fire in Braddell Road, causing evening rush-hour jam; no injuries reported
+Date: 23 November 2026, 9.46pm
+Link: https://www.straitstimes.com/singapore/bus-catches-fire-in-braddell-road-causing-evening-rush-hour-jam-no-injuries-reported
+Summary: A bus engine compartment caught fire in Braddell Road on 23 November; SCDF was alerted at 6.55pm and put the fire out with one water jet. No injuries were reported and the cause is under investigation. Eight bus services were delayed by up to 50 minutes and two were diverted.
+SimplyGo: Yes — the delays were reported from a public transport status update on the SimplyGo app at 8.52pm.
+
+2. Faster charging, fewer apps: Tesla opens chargers to other EVs; SimplyGo rolls out search and pay
+Date: 25 October 2026, 5.00am
+Link: https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay
+Summary: Tesla opened its four 250kW chargers at Dunearn Village to all EVs, charging non-Tesla drivers 63–91 cents per kWh, while its other 18 sites stay Tesla-only. SimplyGo rolled out search and payment for EV charging across six smaller operators, covering more than 1,100 points at 332 locations.
+SimplyGo: Yes — central to the story. SimplyGo lets EV drivers locate available charging points and pay across six operators (Busways, Busways Public, G. Tech, City Energy Go, MNL Asia and EV Mobility). Larger operators Charge+, CDG Energy, Shell Recharge and SP Mobility are not on the platform.
+
+3. SimplyGo fixes two-day pre-peak discount glitch that affected 210,000 journeys a day
+Date: 22 August 2026, 1.45pm
+Link: https://www.straitstimes.com/singapore/simplygo-fixes-two-day-pre-peak-discount-glitch-that-affected-210k-daily-journeys
+Summary: A configuration error meant pre-peak discounts were not applied to SimplyGo ez-link and bank-card transactions on 20–21 August, affecting about 210,000 journeys a day. SimplyGo fixed the error and says correct fares are now shown in the app.
+SimplyGo: Yes — central to the story. The faulty fares were SimplyGo transactions.
+
+4. Facial recognition fare payment trial at Punggol Coast MRT station for selected public officers
+Date: 4 August 2026, 7.50pm
+Link: https://www.straitstimes.com/singapore/transport/facial-recognition-fare-payment-trial-at-punggol-coast-mrt-station-for-selected-public-officers
+Summary: LTA is running a closed trial at Punggol Coast MRT station letting selected public officers pass a modified gantry by facial scan, with no plan to expand it and no disclosed duration or locations. It follows a 2018 hands-free trial.
+SimplyGo: Yes — trial passengers linked to SimplyGo cards can use facial scans; the article is tagged SimplyGo.
+
+5. Contra-lane flow for commercial vehicles to begin at Causeway from Dec 1
+Date: 30 November 2026, 8.35am
+Link: https://www.straitstimes.com/asia/se-asia/contra-lane-flow-for-commercial-vehicles-to-begin-at-causeway-from-dec-1
+Summary: A contra-lane system for commercial vehicles starts at the Johor–Singapore Causeway on 1 December, running Monday to Friday, 5.30–9.00am, to ease congestion. Truck operators and business groups welcome it but say success depends on close monitoring, and the RTS Link, due in February 2027, is seen as the longer-term fix.
+SimplyGo: No mention. Note: filed under Asia / SE Asia, not Singapore / Transport, so it does not appear in the Transport section listing.
+
+6. Plans under way to widen Tanah Merah Coast Road near Changi Coast Walk
+Date: 29 November 2026, 5.00am
+Link: https://www.straitstimes.com/singapore/transport/plans-under-way-to-widen-tanah-merah-coast-road-near-changi-coast-walk
+Summary: LTA called a tender on 16 November to widen Tanah Merah Coast Road near Changi Coast Walk and Changi Airport Terminal 5, with a new flyover, bridges and 3.5km of cycling paths, as part of the Changi Southern Corridor project for completion in 2034.
+SimplyGo: No mention.
+
+7. ComfortDelGro to consult unions before changing fares, commissions, rentals for drivers under new pact
+Date: 27 November 2026, 7.01pm
+Link: https://www.straitstimes.com/singapore/comfortdelgro-to-consult-unions-before-changing-fares-commissions-rentals-for-drivers-under-new-pact
+Summary: ComfortDelGro signed collective agreements with the National Private Hire Vehicles Association and the National Taxi Association, the first platform operator to commit in a collective agreement to share data and consult. Changes to fares, rentals, commissions, the app or pilot programmes need consultation and at least two weeks notice except in urgent cases, with a $9 minimum ComfortRide fare. The agreements take effect on 1 December.
+SimplyGo: No mention.
+
+8. Higher taxi fares extended to February 2027 for ComfortDelGro, Strides Premier, GrabCab rides
+Date: 27 November 2026, 6.45pm
+Link: https://www.straitstimes.com/singapore/higher-taxi-fares-extended-to-february-2027-for-comfortdelgro-strides-premier-grabcab-rides
+Summary: The temporary metered fare rises introduced in March, originally ending 30 November, are extended to 28 February 2027, citing high fuel costs. ComfortDelGro keeps its one-cent distance rise and flat-fare driver fee (50 cents under $15, 80 cents at $15 and above), with all extra money going to drivers. Flag-down rates are unchanged.
+SimplyGo: No mention.
+
+9. Hyundai recalls EV model in Singapore due to faulty braking issue
+Date: 27 November 2026, 2.08pm
+Link: https://www.straitstimes.com/singapore/transport/hyundai-recalls-ev-model-in-singapore-due-to-faulty-braking-issue
+Summary: 86 Elexio EVs are being recalled because a fault in the Forward Collision Avoidance system can cause unexpected braking. The fix is available only from February 2027, the cars cannot be driven until fixed, and deliveries and test drives are paused.
+SimplyGo: No mention.
+
+10. The new Western Sydney International Airport: Where is it and what can travellers expect?
+Date: 25 November 2026, 12.15pm
+Link: https://www.straitstimes.com/singapore/transport/the-new-western-sydney-international-airport-where-is-it-and-what-can-travellers-expect
+Summary: The A$5.6 billion airport opened on 25 October, operates 24 hours with no curfew, starts at 10 million passengers a year rising to 82 million, but rail links are delayed. SIA will fly daily, with Jetstar, Air New Zealand and QantasLink also serving it.
+SimplyGo: No mention.
+
+Notes: No article in this list was published in the last 24 hours (30 November 9.00am to 1 December 9.00am). The list reaches back to 4 August 2026 to include the four most recent SimplyGo mentions. All dates are the "Published" date/time as shown on each article page. The Causeway article is filed under Asia / SE Asia, not the Transport section. The ComfortDelGro and taxi fare articles are filed under Singapore, not the Transport section.
