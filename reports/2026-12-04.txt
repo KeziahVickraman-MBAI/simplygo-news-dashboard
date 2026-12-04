@@ -1,0 +1,72 @@
+ST Transport — SimplyGo — Top 10 — 4 December 2026
+Date covered: 4 August – 3 December 2026
+Checked: The Straits Times public transport pages (straitstimes.com), 4 December 2026, about 9.00am SGT. No sign-in, no paywall bypass. Summaries are from each headline, standfirst and visible opening text; article bodies beyond the opening paragraphs are paywalled.
+
+One Straits Times transport article was published in the last 24 hours (3 December 9.00am to 4 December 9.00am): the Delta Air Lines Singapore–Seattle announcement, published 3 December at 9.00am. No Straits Times transport article was dated 4 December as of about 9.07am. The RTS Link article was updated on 3 December at 7.35pm, but its published date is 2 December. No Straits Times article dated 3 December about the new road traffic laws taking effect on 1 December was found.
+
+SIMPLYGO HIGHLIGHT
+Four of the top 10 mention SimplyGo, but none is new: there was no SimplyGo article at all in November or December 2026. The most recent mention is from 23 November, when a bus engine fire in Braddell Road delayed eight bus services by up to 50 minutes, with the delay details sourced from a public transport status update on the SimplyGo app at 8.52pm. The most recent SimplyGo-centred article is from 25 October: SimplyGo rolled out search and payment for EV charging across six operators, covering more than 1,100 charging points at 332 locations. Older SimplyGo stories in the list are the August pre-peak discount glitch fix and the facial-recognition fare trial at Punggol Coast MRT station.
+
+TOP 10
+
+1. Bus catches fire in Braddell Road, causing evening rush-hour jam; no injuries reported
+Date: 23 November 2026, 9.46pm
+Link: https://www.straitstimes.com/singapore/bus-catches-fire-in-braddell-road-causing-evening-rush-hour-jam-no-injuries-reported
+Summary: A bus engine compartment caught fire in Braddell Road on 23 November; SCDF was alerted at 6.55pm and put the fire out with one water jet. No injuries were reported and the cause is under investigation. Eight bus services were delayed by up to 50 minutes and two were diverted.
+SimplyGo: Yes — the delays were reported from a public transport status update on the SimplyGo app at 8.52pm.
+
+2. Faster charging, fewer apps: Tesla opens chargers to other EVs; SimplyGo rolls out search and pay
+Date: 25 October 2026, 5.00am
+Link: https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay
+Summary: Tesla opened its four 250kW chargers at Dunearn Village to all EVs, charging non-Tesla drivers 63–91 cents per kWh, while its other 18 sites stay Tesla-only. SimplyGo rolled out search and payment for EV charging across six smaller operators, covering more than 1,100 points at 332 locations.
+SimplyGo: Yes — central to the story. SimplyGo lets EV drivers locate available charging points and pay across six operators (Busways, Busways Public, G. Tech, City Energy Go, MNL Asia and EV Mobility). Larger operators Charge+, CDG Energy, Shell Recharge and SP Mobility are not on the platform.
+
+3. SimplyGo fixes two-day pre-peak discount glitch that affected 210,000 journeys a day
+Date: 22 August 2026, 1.45pm
+Link: https://www.straitstimes.com/singapore/simplygo-fixes-two-day-pre-peak-discount-glitch-that-affected-210k-daily-journeys
+Summary: A configuration error meant pre-peak discounts were not applied to SimplyGo ez-link and bank-card transactions on 20–21 August, affecting about 210,000 journeys a day. SimplyGo fixed the error and says correct fares are now shown in the app.
+SimplyGo: Yes — central to the story. The faulty fares were SimplyGo transactions.
+
+4. Facial recognition fare payment trial at Punggol Coast MRT station for selected public officers
+Date: 4 August 2026, 7.50pm
+Link: https://www.straitstimes.com/singapore/transport/facial-recognition-fare-payment-trial-at-punggol-coast-mrt-station-for-selected-public-officers
+Summary: LTA is running a closed trial at Punggol Coast MRT station letting selected public officers pass a modified gantry by facial scan, with no plan to expand it and no disclosed duration or locations. It follows a 2018 hands-free trial.
+SimplyGo: Yes — trial passengers linked to SimplyGo cards can use facial scans; the article is tagged SimplyGo.
+
+5. Delta Air Lines to launch Singapore-Seattle direct flight in fourth quarter of 2027
+Date: 3 December 2026, 9.00am (updated 3 December 2026, 10.40pm)
+Link: https://www.straitstimes.com/singapore/transport/delta-air-lines-to-launch-singapore-seattle-direct-flight-in-fourth-quarter-of-2027
+Summary: Delta Air Lines will return to Singapore after more than seven years, with a daily non-stop service between Seattle and Singapore starting in the fourth quarter of 2027, using an Airbus A350-900 aircraft. Delta operates up to 5,500 daily flights to more than 300 destinations.
+SimplyGo: No mention in the visible article text.
+
+6. Travellers can clear Singapore, Malaysia immigration at Woodlands North before taking RTS Link to JB
+Date: 2 December 2026, 5.00pm (updated 3 December 2026, 7.35pm)
+Link: https://www.straitstimes.com/singapore/transport/travellers-can-clear-singapore-malaysia-immigration-at-woodlands-north-before-taking-rts-link-to-jb
+Summary: Travellers heading north will clear both Singapore and Malaysia immigration at Woodlands North before boarding the RTS Link, then proceed directly to the platform with no further checks in Johor Bahru. The station was shown to media on 1 December ahead of its expected February opening; the trip to Bukit Chagar takes about five minutes, with capacity of 10,000 passengers an hour each way.
+SimplyGo: No mention in the visible article text.
+
+7. Road closures and diversions from Dec 4 to 6 for BYD S'pore Int'l Marathon
+Date: 2 December 2026, 4.00pm (updated 3 December 2026, 5.46am)
+Link: https://www.straitstimes.com/sport/road-closures-and-diversions-from-dec-4-to-6-for-byd-spore-intl-marathon
+Summary: Roads in the city will close and buses will be diverted from 4 to 6 December for the BYD Singapore International Marathon, which has over 52,000 participants from 118 countries. Eleven bus services are diverted on 4 December, 38 on 5 December and 39 on 6 December, and selected MRT stretches run free from 2.30am to 4.30am on 6 December.
+SimplyGo: No mention in the visible article text. Note: filed under Sport, not Transport.
+
+8. Contract awarded for TEL extension tunnels to Changi Airport T5, with work starting in Q2 2027
+Date: 2 December 2026, 12.17pm
+Link: https://www.straitstimes.com/singapore/transport/contract-awarded-for-tel-extension-tunnels-to-changi-airport-t5-works-start-in-q2-2027
+Summary: LTA awarded a $433.14 million contract to Shanghai Tunnel Engineering Co (Singapore) to design and build two parallel underground tunnels and a facility building for the Thomson-East Coast Line extension, which will link Sungei Bedok to Changi Airport Terminal 5 and Changi Airport station. Work starts in Q2 2027.
+SimplyGo: No mention in the visible article text.
+
+9. SMRT concludes month-long escalator safety trial at two MRT stations
+Date: 1 December 2026, 10.19pm
+Link: https://www.straitstimes.com/singapore/smrt-concludes-month-long-escalator-safety-trial-at-two-mrt-stations
+Summary: SMRT has ended its month-long trial at City Hall and Raffles Place MRT stations, where commuters were encouraged to stand on both sides of escalators to improve safety and ease congestion. Falls account for most incidents at stations, and commuters had mixed views.
+SimplyGo: No mention in the visible article text. Note: filed under Singapore, not Transport, so it does not appear in the Transport section listing. Published just outside the last 24 hours.
+
+10. Plans under way to widen Tanah Merah Coast Road near Changi Coast Walk
+Date: 29 November 2026, 5.00am
+Link: https://www.straitstimes.com/singapore/transport/plans-under-way-to-widen-tanah-merah-coast-road-near-changi-coast-walk
+Summary: LTA called a tender on 16 November to widen Tanah Merah Coast Road near Changi Coast Walk and Changi Airport Terminal 5, with a new flyover, bridges and 3.5km of cycling paths, as part of the Changi Southern Corridor project for completion in 2034.
+SimplyGo: No mention.
+
+Notes: One article in this list was published in the last 24 hours (3 December 9.00am to 4 December 9.00am). The list reaches back to 4 August 2026 to include the four most recent SimplyGo mentions. All dates are the "Published" date/time as shown on each article page. The Hyundai Ioniq 5 recall article from yesterday's list drops out today; the Transport listing now shows a different Hyundai recall article, about the Elexio model and a faulty braking issue, also dated 27 November 2026. The marathon article is filed under Sport and the SMRT escalator article under Singapore, not the Transport section.
