@@ -1,0 +1,72 @@
+ST Transport — SimplyGo — Top 10 — 8 December 2026
+Date covered: 4 August – 8 December 2026
+Checked: The Straits Times public transport pages (straitstimes.com), 8 December 2026, about 9.00am SGT. No sign-in, no paywall bypass. All six re-checked article pages loaded in full; summaries are from each headline, standfirst and visible article text.
+
+Two new transport articles were published in the last 24 hours (7 December 9.00am to 8 December 9.00am): the SimplyGo/HelloRide article (7 December, 6.00pm) and the cyclist-accidents article (8 December, 5.00am).
+
+SIMPLYGO HIGHLIGHT
+A new SimplyGo article — the first in December 2026. HelloRide bicycles can now be rented through the SimplyGo app: users can locate nearby bikes and pay with ez-link or concession cards, which are the only payment options for HelloRide rentals in the SimplyGo app. This ends the run of no SimplyGo articles in November or December; the previous most recent mention was the Braddell Road bus fire on 23 November. Five of the top 10 mention SimplyGo.
+
+TOP 10
+
+1. SimplyGo app can now be used to search and pay for HelloRide bicycles
+Date: 7 December 2026, 6.00pm (updated 7 December 2026, 10.05pm)
+Link: https://www.straitstimes.com/singapore/transport/now-you-can-use-simplygo-app-to-search-and-pay-for-helloride-bicycles
+Summary: HelloRide bicycles can now be rented through the SimplyGo app, letting users locate nearby bikes and pay with ez-link or concession cards. Users must link their SimplyGo account with HelloRide via "Services" and "Partners" before searching for and unlocking bikes. SimplyGo is a wholly owned subsidiary of the Land Transport Authority.
+SimplyGo: Yes — central to the story. The SimplyGo app is the subject.
+
+2. Bus catches fire in Braddell Road, causing evening rush-hour jam; no injuries reported
+Date: 23 November 2026, 9.46pm (updated 26 November 2026, 4.44pm)
+Link: https://www.straitstimes.com/singapore/bus-catches-fire-in-braddell-road-causing-evening-rush-hour-jam-no-injuries-reported
+Summary: A bus engine compartment caught fire in Braddell Road on 23 November; SCDF was alerted at 6.55pm and put the fire out with one water jet. No injuries were reported and the cause is under investigation. Eight bus services were delayed by up to 50 minutes and two were diverted.
+SimplyGo: Yes — the delays were reported from a public transport status update on the SimplyGo app at 8.52pm.
+
+3. Faster charging, fewer apps: Tesla opens chargers to other EVs; SimplyGo rolls out search and pay
+Date: 25 October 2026, 5.00am (updated 25 October 2026, 10.14am)
+Link: https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay
+Summary: Tesla opened its four 250kW chargers at Dunearn Village to all EVs, charging non-Tesla drivers 63–91 cents per kWh, while its other 18 sites stay Tesla-only. SimplyGo rolled out search and payment for EV charging across six smaller operators, covering more than 1,100 points at 332 locations.
+SimplyGo: Yes — central to the story. SimplyGo lets EV drivers locate available charging points and pay across six operators (Busways, Busways Public, G. Tech, City Energy Go, MNL Asia and EV Mobility). Larger operators Charge+, CDG Energy, Shell Recharge and SP Mobility are not on the platform.
+
+4. SimplyGo fixes two-day pre-peak discount glitch that affected 210,000 journeys a day
+Date: 22 August 2026, 1.45pm (updated 22 August 2026, 5.37pm)
+Link: https://www.straitstimes.com/singapore/simplygo-fixes-two-day-pre-peak-discount-glitch-that-affected-210k-daily-journeys
+Summary: A configuration error meant pre-peak discounts were not applied to SimplyGo ez-link and bank-card transactions on 20–21 August, affecting about 210,000 journeys a day. SimplyGo fixed the error and says correct fares are now shown in the app.
+SimplyGo: Yes — central to the story. The faulty fares were SimplyGo transactions.
+
+5. Facial recognition fare payment trial at Punggol Coast MRT station for selected public officers
+Date: 4 August 2026, 7.50pm
+Link: https://www.straitstimes.com/singapore/transport/facial-recognition-fare-payment-trial-at-punggol-coast-mrt-station-for-selected-public-officers
+Summary: LTA is running a closed trial at Punggol Coast MRT station letting selected public officers pass a modified gantry by facial scan, with no plan to expand it and no disclosed duration or locations. It follows a 2018 hands-free trial.
+SimplyGo: Yes — trial passengers linked to SimplyGo cards can use facial scans; the article is tagged SimplyGo.
+
+6. Tackling rise in cyclist accidents will need better road design, motorist behaviour: Experts
+Date: 8 December 2026, 5.00am (updated 8 December 2026, 5.00am)
+Link: https://www.straitstimes.com/singapore/transport/tackling-rise-in-cyclist-accidents-will-need-better-road-design-motorist-behaviour-experts
+Summary: Experts say tackling rising cyclist accidents will need better road design and motorist behaviour, after three fatal accidents over three days in November: a 37-year-old cyclist on 11 November, 24-year-old triathlete Russell Lee on 12 November, and a 75-year-old man on a power-assisted bicycle on 13 November. Cyclist-linked accidents rose from 581 in 2023 to 620 in 2024 and 772 in 2025.
+SimplyGo: No mention in the visible article text.
+
+7. It's boom time for EV brands, but car buyers need better protections when dealerships fold
+Date: 6 December 2026, 5.00am (updated 6 December 2026, 4.25pm)
+Link: https://www.straitstimes.com/singapore/transport/its-boom-time-for-ev-brands-but-car-buyers-need-better-protections-when-dealerships-fold
+Summary: EVs made up 62.8 per cent of 45,188 new car registrations in January–October 2026, yet at least two EV brands have closed showrooms since 2025, most recently JMEV. This commentary argues for licensing, a consumer-protection bond, ring-fenced payments and a more active LTA role.
+SimplyGo: No mention in the visible article text.
+
+8. Cyclists, motorists to be consulted to improve road safety, foster mutual understanding
+Date: 4 December 2026, 11.11pm (updated 5 December 2026, 12.06pm)
+Link: https://www.straitstimes.com/singapore/transport/cyclists-motorists-to-be-consulted-to-improve-road-safety-foster-mutual-understanding
+Summary: Cyclists and motorists will be consulted in the coming weeks on making cycling paths and roads safer, after three cyclists died in separate accidents between 11 and 13 November. The Active Mobility Advisory Panel said the sessions aim to build mutual understanding and find practical safety solutions, which will then be shared with the authorities.
+SimplyGo: No mention in the visible article text.
+
+9. Aussie budget carrier Jetstar Airways to stop flights out of Singapore from mid-2027
+Date: 4 December 2026, 4.56pm (updated 4 December 2026, 10.46pm)
+Link: https://www.straitstimes.com/singapore/transport/aussie-budget-carrier-jetstar-airways-to-stop-flights-out-of-singapore-from-mid-2027
+Summary: Jetstar Airways will stop all flights out of Changi Airport by August 2027, ending 16 years in Singapore, and redeploy capacity to faster-growing markets; its Singapore–Denpasar service ends on 1 June 2027 and its four-times-weekly Melbourne service is affected. The announcement was in a Jetstar statement on 2 December, which gave no reason.
+SimplyGo: No mention in the visible article text.
+
+10. What happened in the 7 incidents involving self-driving vehicles since July 2026
+Date: 4 December 2026, 10.03am (updated 4 December 2026, 5.59pm)
+Link: https://www.straitstimes.com/singapore/transport/what-happened-in-the-7-incidents-involving-self-driving-vehicles-since-july-2026
+Summary: LTA's first quarterly report on self-driving vehicles details seven incidents since July, including two traffic violations — a Grab vehicle braking as it approached a green light, and a ComfortDelGro vehicle stopping inside a yellow box. None of the incidents caused injuries, and operators paused testing at the spots involved.
+SimplyGo: No mention in the visible article text.
+
+Notes: Two new articles in the last 24 hours (7 December 9.00am to 8 December 9.00am). The list reaches back to 4 August 2026 to include the five most recent SimplyGo mentions. All dates are the "Published" date/time as shown on each article page, with "Updated" times added where the page shows them. Headlines and dates for items 1, 6, 7, 8 and 9 were re-verified on their article pages today; the cyclist-accidents summary uses only figures confirmed on the re-verified page (the "10 killed in Jan–Sep 2026" figures from the first browser pass do not appear on the article page and were not used). The HelloRide article-page headline is "SimplyGo app can now be used to search and pay for HelloRide bicycles"; the shorter "SimplyGo app adds HelloRide bicycle search and payment" is only the browser-tab title. The "30 self-driving vehicles logged 190,000km" article (4 December, 10.00am) and the Circle Line power bank fire (3 December) drop out of the top 10. The Delta Air Lines Singapore–Los Angeles direct flight (3 December), the passport-free QR immigration clearance (2 December) and the TEL extension tunnels contract (2 December) remain outside the top 10.
