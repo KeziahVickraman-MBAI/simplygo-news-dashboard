@@ -1,0 +1,72 @@
+ST Transport — SimplyGo — Top 10 — 9 December 2026
+Date covered: 4 August – 8 December 2026
+Checked: The Straits Times public transport pages (straitstimes.com), 9 December 2026, about 9.00am SGT. No sign-in, no paywall bypass. Article pages for the three newest items were verified in full; summaries are from each headline, standfirst and visible article text.
+
+Three new transport articles were published in the last 24 hours (8 December 9.00am to 9 December 9.00am): the SBS Transit COO appointment (8 December, 9.40am), the green jet fuel trial (8 December, 3.00pm) and the IATA airfares forecast (8 December, 5.00pm). No new SimplyGo article was published in that window, and no transport article dated 9 December 2026 was found at the time of checking.
+
+SIMPLYGO HIGHLIGHT
+No new SimplyGo article since the HelloRide article of 7 December 2026, which remains the most recent SimplyGo mention. Five of the top 10 mention SimplyGo.
+
+TOP 10
+
+1. SimplyGo app can now be used to search and pay for HelloRide bicycles
+Date: 7 December 2026, 6.00pm (updated 7 December 2026, 10.05pm)
+Link: https://www.straitstimes.com/singapore/transport/simplygo-app-can-now-be-used-to-search-and-pay-for-helloride-bicycles
+Summary: HelloRide bicycles can now be rented through the SimplyGo app, letting users locate nearby bikes and pay with ez-link or concession cards. Users must link their SimplyGo account with HelloRide via "Services" and "Partners" before searching for and unlocking bikes. SimplyGo is a wholly owned subsidiary of the Land Transport Authority.
+SimplyGo: Yes — central to the story. The SimplyGo app is the subject.
+
+2. Bus catches fire in Braddell Road, causing evening rush-hour jam; no injuries reported
+Date: 23 November 2026, 9.46pm (updated 26 November 2026, 4.44pm)
+Link: https://www.straitstimes.com/singapore/bus-catches-fire-in-braddell-road-causing-evening-rush-hour-jam-no-injuries-reported
+Summary: A bus engine compartment caught fire in Braddell Road on 23 November; SCDF was alerted at 6.55pm and put the fire out with one water jet. No injuries were reported and the cause is under investigation. Eight bus services were delayed by up to 50 minutes and two were diverted.
+SimplyGo: Yes — the delays were reported from a public transport status update on the SimplyGo app at 8.52pm.
+
+3. Faster charging, fewer apps: Tesla opens chargers to other EVs; SimplyGo rolls out search and pay
+Date: 25 October 2026, 5.00am (updated 25 October 2026, 10.14am)
+Link: https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay
+Summary: Tesla opened its four 250kW chargers at Dunearn Village to all EVs, charging non-Tesla drivers 63–91 cents per kWh, while its other 18 sites stay Tesla-only. SimplyGo rolled out search and payment for EV charging across six smaller operators, covering more than 1,100 points at 332 locations.
+SimplyGo: Yes — central to the story. SimplyGo lets EV drivers locate available charging points and pay across six operators (Busways, Busways Public, G. Tech, City Energy Go, MNL Asia and EV Mobility). Larger operators Charge+, CDG Energy, Shell Recharge and SP Mobility are not on the platform.
+
+4. SimplyGo fixes two-day pre-peak discount glitch that affected 210,000 journeys a day
+Date: 22 August 2026, 1.45pm (updated 22 August 2026, 5.37pm)
+Link: https://www.straitstimes.com/singapore/simplygo-fixes-two-day-pre-peak-discount-glitch-that-affected-210k-daily-journeys
+Summary: A configuration error meant pre-peak discounts were not applied to SimplyGo ez-link and bank-card transactions on 20–21 August, affecting about 210,000 journeys a day. SimplyGo fixed the error and says correct fares are now shown in the app.
+SimplyGo: Yes — central to the story. The faulty fares were SimplyGo transactions.
+
+5. Facial recognition fare payment trial at Punggol Coast MRT station for selected public officers
+Date: 4 August 2026, 7.50pm
+Link: https://www.straitstimes.com/singapore/transport/facial-recognition-fare-payment-trial-at-punggol-coast-mrt-station-for-selected-public-officers
+Summary: LTA is running a closed trial at Punggol Coast MRT station letting selected public officers pass a modified gantry by facial scan, with no plan to expand it and no disclosed duration or locations. It follows a 2018 hands-free trial.
+SimplyGo: Yes — trial passengers linked to SimplyGo cards can use facial scans; the article is tagged SimplyGo.
+
+6. Airfares forecast to increase in 2027 amid high fuel prices and operating costs: IATA
+Date: 8 December 2026, 5.00pm (updated 8 December 2026, 7.41pm)
+Link: https://www.straitstimes.com/singapore/transport/airfares-forecast-to-increase-in-2027-amid-high-fuel-prices-and-operating-costs-iata
+Summary: IATA forecasts average return airfares of US$499 in 2027, 4.6 per cent higher than in 2026, as airlines pass on higher costs. The industry's fuel bill is forecast to reach a record US$438 billion, squeezing profits, with Asia-Pacific net profit falling to US$400 million from US$4.1 billion in 2026.
+SimplyGo: No mention in the visible article text.
+
+7. Singapore to help support efforts to make green jet fuel cheaper with new global trial project
+Date: 8 December 2026, 3.00pm (updated 8 December 2026, 6.47pm)
+Link: https://www.straitstimes.com/singapore/transport/singapore-to-help-support-efforts-to-make-green-jet-fuel-cheaper-with-new-global-trial-project
+Summary: Singapore will join an IATA-led global trial starting in 2027 that pools airline demand for sustainable aviation fuel to lower its price, involving SAFCo, BOC Aviation, GenZero, the World Bank's MIGA and firms including Fiji Airways. Singapore will also start a green jet fuel levy on 1 January 2027, with economy and premium economy passengers paying between $1 and $10.40.
+SimplyGo: No mention in the visible article text.
+
+8. SBS Transit appoints Tommy Tan as group COO in newly created post
+Date: 8 December 2026, 9.40am (updated 8 December 2026, 11.27am)
+Link: https://www.straitstimes.com/singapore/sbs-transit-appoints-tommy-tan-as-group-coo
+Summary: SBS Transit has named Tommy Tan as its first group chief operating officer, effective 1 January 2027, while he retains his role as chief executive of its bus business. The newly created post is intended to strengthen leadership across bus and rail, with Tan overseeing seven group functions including customer experience, information technology, training and commercial.
+SimplyGo: No mention in the visible article text.
+
+9. Tackling rise in cyclist accidents will need better road design, motorist behaviour: Experts
+Date: 8 December 2026, 5.00am (updated 8 December 2026, 5.00am)
+Link: https://www.straitstimes.com/singapore/transport/tackling-rise-in-cyclist-accidents-will-need-better-road-design-motorist-behaviour-experts
+Summary: Experts say tackling rising cyclist accidents will need better road design and motorist behaviour, after three fatal accidents over three days in November: a 37-year-old cyclist on 11 November, 24-year-old triathlete Russell Lee on 12 November, and a 75-year-old man on a power-assisted bicycle on 13 November. Cyclist-linked accidents rose from 581 in 2023 to 620 in 2024 and 772 in 2025.
+SimplyGo: No mention in the visible article text.
+
+10. It's boom time for EV brands, but car buyers need better protections when dealerships fold
+Date: 6 December 2026, 5.00am (updated 6 December 2026, 4.25pm)
+Link: https://www.straitstimes.com/singapore/transport/its-boom-time-for-ev-brands-but-car-buyers-need-better-protections-when-dealerships-fold
+Summary: EVs made up 62.8 per cent of 45,188 new car registrations in January–October 2026, yet at least two EV brands have closed showrooms since 2025, most recently JMEV. This commentary argues for licensing, a consumer-protection bond, ring-fenced payments and a more active LTA role.
+SimplyGo: No mention in the visible article text.
+
+Notes: Three new articles in the last 24 hours (8 December 9.00am to 9 December 9.00am). The list reaches back to 4 August 2026 to include the five most recent SimplyGo mentions. All dates are the "Published" date/time as shown on each article page, with "Updated" times added where the page shows them. Headlines and dates for items 6, 7 and 8 were verified on their article pages today; items 1, 2, 3, 4, 5, 9 and 10 carry the dates and summaries verified on their article pages on 8 December 2026. The "Cyclists, motorists to be consulted" article (4 December, 11.11pm), the Jetstar article (4 December, 4.56pm) and the self-driving incidents article (4 December, 10.03am) drop out of the top 10. The SBS Transit COO article does not appear in the transport section's first 10 listings; it was found via the ST site search and verified on its own article page.
