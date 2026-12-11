@@ -1,0 +1,72 @@
+ST Transport — SimplyGo — Top 10 — 11 December 2026
+Date covered: 4 August – 9 December 2026
+Checked: The Straits Times public transport pages (straitstimes.com), 11 December 2026, about 9.00am SGT. No sign-in, no paywall bypass. The three newest article pages (EV charging, Flights/Mid-East, COE) were re-verified in full today; items 2–6 carry dates and summaries verified on their article pages on 8 December 2026, and items 9 and 10 were verified on 10 December 2026.
+
+No new transport articles were published in the last 24 hours (10 December 9.00am to 11 December 9.00am). No transport article dated 10 or 11 December 2026 was found at the time of checking; the newest article shown was dated 9 December, 5.25pm. The top 10 is therefore unchanged from yesterday's report. The transport listing initially showed different headlines for the three 9 December articles; each was checked against its article page today and confirmed to be the same article as in yesterday's report, with the correct URLs below. The COE article was updated again, and now shows updated 10 December, 1.02pm.
+
+SIMPLYGO HIGHLIGHT
+No new SimplyGo mention in the last 24 hours. Six of the top 10 mention SimplyGo; the HelloRide article of 7 December remains the most recent SimplyGo-centred article.
+
+TOP 10
+
+1. EV charging operators tweak pricing to curb hogging of spaces, team up to expand network
+Date: 9 December 2026, 4.30pm (updated 9 December 2026, 10.15pm)
+Link: https://www.straitstimes.com/singapore/transport/ev-charging-operators-tweak-pricing-to-curb-lot-hogging-team-up-with-each-other-to-expand-network
+Summary: CDG Energy introduced a $15 minimum spend and off-peak pricing to stop drivers occupying chargers after charging, while operators expand through roaming deals, including a CDG Energy–Go agreement from 4 December. The article also notes SimplyGo's EV charging service, launched in October, which aggregates chargers across six operators.
+SimplyGo: Yes — the article notes SimplyGo's EV charging service, launched in October, which aggregates chargers across six independent operators, letting users locate and charge without using separate apps.
+
+2. SimplyGo app can now be used to search and pay for HelloRide bicycles
+Date: 7 December 2026, 6.00pm (updated 7 December 2026, 10.05pm)
+Link: https://www.straitstimes.com/singapore/transport/simplygo-app-can-now-be-used-to-search-and-pay-for-helloride-bicycles
+Summary: HelloRide bicycles can now be rented through the SimplyGo app, letting users locate nearby bikes and pay with ez-link or concession cards. Users must link their SimplyGo account with HelloRide via "Services" and "Partners" before searching for and unlocking bikes. SimplyGo is a wholly owned subsidiary of the Land Transport Authority.
+SimplyGo: Yes — central to the story. The SimplyGo app is the subject.
+
+3. Bus catches fire in Braddell Road, causing evening rush-hour jam; no injuries reported
+Date: 23 November 2026, 9.46pm (updated 26 November 2026, 4.44pm)
+Link: https://www.straitstimes.com/singapore/bus-catches-fire-in-braddell-road-causing-evening-rush-hour-jam-no-injuries-reported
+Summary: A bus engine compartment caught fire in Braddell Road on 23 November; SCDF was alerted at 6.55pm and put the fire out with one water jet. No injuries were reported and the cause is under investigation. Eight bus services were delayed by up to 50 minutes and two were diverted.
+SimplyGo: Yes — the delays were reported from a public transport status update on the SimplyGo app at 8.52pm.
+
+4. Faster charging, fewer apps: Tesla opens chargers to other EVs; SimplyGo rolls out search and pay
+Date: 25 October 2026, 5.00am (updated 25 October 2026, 10.14am)
+Link: https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay
+Summary: Tesla opened its four 250kW chargers at Dunearn Village to all EVs, charging non-Tesla drivers 63–91 cents per kWh, while its other 18 sites stay Tesla-only. SimplyGo rolled out search and payment for EV charging across six smaller operators, covering more than 1,100 points at 332 locations.
+SimplyGo: Yes — central to the story. SimplyGo lets EV drivers locate available charging points and pay across six operators (Busways, Busways Public, G. Tech, City Energy Go, MNL Asia and EV Mobility). Larger operators Charge+, CDG Energy, Shell Recharge and SP Mobility are not on the platform.
+
+5. SimplyGo fixes two-day pre-peak discount glitch that affected 210,000 journeys a day
+Date: 22 August 2026, 1.45pm (updated 22 August 2026, 5.37pm)
+Link: https://www.straitstimes.com/singapore/simplygo-fixes-two-day-pre-peak-discount-glitch-that-affected-210k-daily-journeys
+Summary: A configuration error meant pre-peak discounts were not applied to SimplyGo ez-link and bank-card transactions on 20–21 August, affecting about 210,000 journeys a day. SimplyGo fixed the error and says correct fares are now shown in the app.
+SimplyGo: Yes — central to the story. The faulty fares were SimplyGo transactions.
+
+6. Facial recognition fare payment trial at Punggol Coast MRT station for selected public officers
+Date: 4 August 2026, 7.50pm
+Link: https://www.straitstimes.com/singapore/transport/facial-recognition-fare-payment-trial-at-punggol-coast-mrt-station-for-selected-public-officers
+Summary: LTA is running a closed trial at Punggol Coast MRT station letting selected public officers pass a modified gantry by facial scan, with no plan to expand it and no disclosed duration or locations. It follows a 2018 hands-free trial.
+SimplyGo: Yes — trial passengers linked to SimplyGo cards can use facial scans; the article is tagged SimplyGo.
+
+7. Flights affected by Mid-East conflict added 73 million km and 68,600 hours to airborne time: IATA
+Date: 9 December 2026, 5.25pm (updated 9 December 2026, 8.10pm)
+Link: https://www.straitstimes.com/singapore/transport/flights-affected-by-mid-east-conflict-added-73-million-km-and-67000-hours-to-airborne-time-iata
+Summary: An IATA study released on 9 December found that 482,358 flights affected by the Middle East conflict between March and October flew 73.3 million km further and spent 68,600 more hours in the air after being rerouted, mainly following strikes on Iran on 28 February. The detours raised fuel, operating and emissions costs, while Changi Airport was among the beneficiaries, with about 4,600 diverted flights.
+SimplyGo: No mention in the visible article text.
+
+8. COE premium for Cat A dips 1% to $128,790; Cat B inches up
+Date: 9 December 2026, 4.51pm (updated 10 December 2026, 1.02pm)
+Link: https://www.straitstimes.com/singapore/transport/coe-premium-for-cat-a-dips-1-to-128790-cat-b-inches-up
+Summary: In the second COE tender of December, the Cat A premium fell 1 per cent to $128,790 from $130,100, while Cat B rose 2.7 per cent to $128,989 from $125,600; Cat E fell 5.2 per cent, Cat C rose 1.8 per cent and Cat D was unchanged. Analysts expect premiums to rise in coming months because COE supply is expected to shrink in 2026.
+SimplyGo: No mention in the visible article text.
+
+9. Grab offers free shuttles, group ride discounts to fans attending BTS' Arirang concert
+Date: 9 December 2026, 3.56pm (updated 9 December 2026, 4.22pm)
+Link: https://www.straitstimes.com/singapore/grab-offers-free-shuttles-group-ride-discounts-to-fans-attending-bts-arirang-concert
+Summary: Grab will run free shuttles to National Stadium for BTS' Arirang concerts from 17 to 21 December, including four post-show buses from Stadium MRT station, and is offering group-ride discounts of up to 20 per cent for bookings of two to six, alongside other transport arrangements for the concerts.
+SimplyGo: No mention in the visible article text. (Singapore section, not the Transport section.)
+
+10. Lower alcohol limits to curb drink driving will start on March 1, 2027: Edwin Tong
+Date: 8 December 2026, 9.00pm (updated 9 December 2026, 9.31am)
+Link: https://www.straitstimes.com/singapore/courts-crime/lower-alcohol-limits-to-curb-drink-driving-will-start-march-1-2027-edwin-tong
+Summary: From 1 March 2027 the alcohol limit for drivers will be lowered by more than half, Law Minister Edwin Tong said, after the change was passed in Parliament in August following a 10-year high in road traffic deaths in 2025 and a rise in drink-driving arrests in the first half of 2026.
+SimplyGo: No mention in the visible article text. (Courts & Crime section, not the Transport section.)
+
+Notes: No new articles in the last 24 hours (10 December 9.00am to 11 December 9.00am); the top 10 is unchanged from 10 December. The list reaches back to 4 August 2026 to include the six most recent SimplyGo mentions. All dates are the "Published" date/time as shown on each article page, with "Updated" times added where the page shows them. Headlines and dates for items 1, 7 and 8 were re-verified on their article pages today; the listing headlines first read for those three did not match the article pages and were not used. The URL slug for item 7 reads "67000 hours" while the headline says 68,600 hours. The next most recent transport article, the IATA airfares forecast (8 December, 5.00pm), sits just outside the top 10. Items 9 and 10 are transport news found via ST site search; neither appears in the Transport section listing.
