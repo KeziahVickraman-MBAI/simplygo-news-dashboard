@@ -1,0 +1,72 @@
+ST Transport — SimplyGo — Top 10 — 12 December 2026
+Date covered: 4 August – 11 December 2026
+Checked: The Straits Times public transport pages (straitstimes.com), 12 December 2026, about 9.00am SGT. No sign-in, no paywall bypass. The four newest articles (all 11 December) were verified on their article pages today; items 1–6 carry dates and summaries verified on their article pages on 8–11 December 2026.
+
+Four new transport articles were published in the last 24 hours (11 December 9.00am to 12 December 9.00am), all on 11 December afternoon. No transport article dated 12 December 2026 was shown at the time of checking, and none of the four new articles mentions SimplyGo. They enter the top 10 at items 7–10, replacing yesterday's items 7–10.
+
+SIMPLYGO HIGHLIGHT
+No new SimplyGo mention in the last 24 hours. Six of the top 10 mention SimplyGo; the HelloRide article of 7 December remains the most recent SimplyGo-centred article.
+
+TOP 10
+
+1. EV charging operators tweak pricing to curb hogging of spaces, team up to expand network
+Date: 9 December 2026, 4.30pm (updated 9 December 2026, 10.15pm)
+Link: https://www.straitstimes.com/singapore/transport/ev-charging-operators-tweak-pricing-to-curb-lot-hogging-team-up-with-each-other-to-expand-network
+Summary: CDG Energy introduced a $15 minimum spend and off-peak pricing to stop drivers occupying chargers after charging, while operators expand through roaming deals, including a CDG Energy–Go agreement from 4 December. The article also notes SimplyGo's EV charging service, launched in October, which aggregates chargers across six operators.
+SimplyGo: Yes — the article notes SimplyGo's EV charging service, launched in October, which aggregates chargers across six independent operators, letting users locate and charge without using separate apps.
+
+2. SimplyGo app can now be used to search and pay for HelloRide bicycles
+Date: 7 December 2026, 6.00pm (updated 7 December 2026, 10.05pm)
+Link: https://www.straitstimes.com/singapore/transport/simplygo-app-can-now-be-used-to-search-and-pay-for-helloride-bicycles
+Summary: HelloRide bicycles can now be rented through the SimplyGo app, letting users locate nearby bikes and pay with ez-link or concession cards. Users must link their SimplyGo account with HelloRide via "Services" and "Partners" before searching for and unlocking bikes. SimplyGo is a wholly owned subsidiary of the Land Transport Authority.
+SimplyGo: Yes — central to the story. The SimplyGo app is the subject.
+
+3. Bus catches fire in Braddell Road, causing evening rush-hour jam; no injuries reported
+Date: 23 November 2026, 9.46pm (updated 26 November 2026, 4.44pm)
+Link: https://www.straitstimes.com/singapore/bus-catches-fire-in-braddell-road-causing-evening-rush-hour-jam-no-injuries-reported
+Summary: A bus engine compartment caught fire in Braddell Road on 23 November; SCDF was alerted at 6.55pm and put the fire out with one water jet. No injuries were reported and the cause is under investigation. Eight bus services were delayed by up to 50 minutes and two were diverted.
+SimplyGo: Yes — the delays were reported from a public transport status update on the SimplyGo app at 8.52pm.
+
+4. Faster charging, fewer apps: Tesla opens chargers to other EVs; SimplyGo rolls out search and pay
+Date: 25 October 2026, 5.00am (updated 25 October 2026, 10.14am)
+Link: https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay
+Summary: Tesla opened its four 250kW chargers at Dunearn Village to all EVs, charging non-Tesla drivers 63–91 cents per kWh, while its other 18 sites stay Tesla-only. SimplyGo rolled out search and payment for EV charging across six smaller operators, covering more than 1,100 points at 332 locations.
+SimplyGo: Yes — central to the story. SimplyGo lets EV drivers locate available charging points and pay across six operators (Busways, Busways Public, G. Tech, City Energy Go, MNL Asia and EV Mobility). Larger operators Charge+, CDG Energy, Shell Recharge and SP Mobility are not on the platform.
+
+5. SimplyGo fixes two-day pre-peak discount glitch that affected 210,000 journeys a day
+Date: 22 August 2026, 1.45pm (updated 22 August 2026, 5.37pm)
+Link: https://www.straitstimes.com/singapore/simplygo-fixes-two-day-pre-peak-discount-glitch-that-affected-210k-daily-journeys
+Summary: A configuration error meant pre-peak discounts were not applied to SimplyGo ez-link and bank-card transactions on 20–21 August, affecting about 210,000 journeys a day. SimplyGo fixed the error and says correct fares are now shown in the app.
+SimplyGo: Yes — central to the story. The faulty fares were SimplyGo transactions.
+
+6. Facial recognition fare payment trial at Punggol Coast MRT station for selected public officers
+Date: 4 August 2026, 7.50pm
+Link: https://www.straitstimes.com/singapore/transport/facial-recognition-fare-payment-trial-at-punggol-coast-mrt-station-for-selected-public-officers
+Summary: LTA is running a closed trial at Punggol Coast MRT station letting selected public officers pass a modified gantry by facial scan, with no plan to expand it and no disclosed duration or locations. It follows a 2018 hands-free trial.
+SimplyGo: Yes — trial passengers linked to SimplyGo cards can use facial scans; the article is tagged SimplyGo.
+
+7. Bus and MRT workers to get healthier food options at newly upgraded staff canteens
+Date: 11 December 2026, 4.07pm (updated 11 December 2026, 5.48pm)
+Link: https://www.straitstimes.com/singapore/transport/bus-and-mrt-workers-to-get-healthier-food-options-at-newly-upgraded-staff-canteens
+Summary: The National Transport Workers' Union launched the first upgraded "Kaki Point" canteen at Shenton Way Bus Terminal on 11 December, offering healthier lower-calorie, lower-sodium food and lower-/no-sugar drinks. It plans to revamp 53 canteens in transport hubs and bus and train depots by 2030, alongside round-the-clock "Kaki 24hr" vending machines.
+SimplyGo: No mention in the visible article text.
+
+8. Bus, train services extended on eves of Christmas and New Year
+Date: 11 December 2026, 3.00pm (updated 11 December 2026, 3.00pm)
+Link: https://www.straitstimes.com/singapore/bus-train-services-extended-on-eves-of-christmas-and-new-year
+Summary: SBS Transit and SMRT will extend most MRT and LRT services late on 24 and 31 December, with no extension for Bukit Panjang LRT or Changi Airport services. Fifty-six bus services will also run longer, while evening trips on 59 bus services will be brought forward.
+SimplyGo: No mention in the visible article text. (Singapore section, not shown in the Transport section listing.)
+
+9. Physical barriers, double yellow zigzag lines among proposals to help protect cyclists on the road
+Date: 11 December 2026, 2.45pm (updated 11 December 2026, 4.38pm)
+Link: https://www.straitstimes.com/singapore/transport/physical-barriers-double-yellow-zigzag-lines-among-proposals-to-help-protect-cyclists-on-the-road
+Summary: Proposals to make roads safer for cyclists include physical barriers separating cycling lanes from traffic and more double yellow zigzag lines to deter illegal parking, put forward after a spate of cyclist deaths in November. The authorities will engage different groups of road users to understand their concerns, as barriers could limit overtaking space and zigzag markings would paint more of the road surface.
+SimplyGo: No mention in the visible article text.
+
+10. Golf driving range moved, canals re-routed for construction of 3 stations on TEL, Downtown Line
+Date: 11 December 2026, 12.00pm (updated 11 December 2026, 10.30pm)
+Link: https://www.straitstimes.com/singapore/transport/golf-driving-range-moved-canals-re-routed-for-construction-of-3-stations-on-tel-downtown-line
+Summary: Engineers building Bedok South and Sungei Bedok stations on the Thomson-East Coast Line and Xilin station on the Downtown Line had to relocate part of a golf course driving range, divert canals in stages, and build around major sewer and water infrastructure. The three stations and the East Coast Integrated Depot will open on 26 December 2026, after delays from an original 2024 opening.
+SimplyGo: No mention in the visible article text.
+
+Notes: Four new articles in the last 24 hours (11 December 9.00am to 12 December 9.00am), none mentioning SimplyGo; no article dated 12 December was shown. The list reaches back to 4 August 2026 to include the six most recent SimplyGo mentions, which are placed first, followed by the four newest transport articles. All dates are the "Published" date/time as shown on each article page, with "Updated" times added where the page shows them. Item 8 sits under the Singapore section and was not shown in the Transport listing. Yesterday's items 7–10 (9 December flights, COE and Grab/BTS articles, and the 8 December drink-driving article) drop out of the top 10.
