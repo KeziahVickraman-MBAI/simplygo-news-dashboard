@@ -1,0 +1,72 @@
+ST Transport — SimplyGo — Top 10 — 14 December 2026
+Date covered: 4 August – 14 December 2026
+Checked: The Straits Times public pages (straitstimes.com), 14 December 2026, about 8.57am–9.06am SGT. No sign-in, no paywall bypass. The Transport listing, Singapore “Latest” list and ST search for “SimplyGo” were checked today; items 1–6 carry dates and summaries verified on their article pages on 8–12 December 2026, and items 7–10 were verified on their article pages today.
+
+Transport-relevant articles were published in the last 24 hours (13 December 9.00am to 14 December 9.00am), including a Bangkok ferry accident article on 14 December and motorcycle-theft, car-database cyberbreach, cyclist-death and SIA diversion articles on 13 December. None mentions SimplyGo in the visible text checked. The Transport section listing itself showed no article dated 12, 13 or 14 December; its newest item was from 11 December. The four newest transport-relevant articles enter the top 10 at items 7–10.
+
+SIMPLYGO HIGHLIGHT
+No new SimplyGo mention in the last 24 hours. Six of the top 10 mention SimplyGo; the HelloRide article of 7 December remains the most recent SimplyGo-centred article in this list, and ST search sorted by newest also showed it first.
+
+TOP 10
+
+1. EV charging operators tweak pricing to curb hogging of spaces, team up to expand network
+Date: 9 December 2026, 4.30pm (updated 9 December 2026, 10.15pm)
+Link: https://www.straitstimes.com/singapore/transport/ev-charging-operators-tweak-pricing-to-curb-lot-hogging-team-up-with-each-other-to-expand-network
+Summary: CDG Energy introduced a $15 minimum spend and off-peak pricing to stop drivers occupying chargers after charging, while operators expand through roaming deals, including a CDG Energy–Go agreement from 4 December. The article also notes SimplyGo's EV charging service, launched in October, which aggregates chargers across six operators.
+SimplyGo: Yes — the article notes SimplyGo's EV charging service, launched in October, which aggregates chargers across six independent operators, letting users locate and charge without using separate apps.
+
+2. SimplyGo app can now be used to search and pay for HelloRide bicycles
+Date: 7 December 2026, 6.00pm (updated 7 December 2026, 10.05pm)
+Link: https://www.straitstimes.com/singapore/transport/simplygo-app-can-now-be-used-to-search-and-pay-for-helloride-bicycles
+Summary: HelloRide bicycles can now be rented through the SimplyGo app, letting users locate nearby bikes and pay with ez-link or concession cards. Users must link their SimplyGo account with HelloRide via "Services" and "Partners" before searching for and unlocking bikes. SimplyGo is a wholly owned subsidiary of the Land Transport Authority.
+SimplyGo: Yes — central to the story. The SimplyGo app is the subject.
+
+3. Bus catches fire in Braddell Road, causing evening rush-hour jam; no injuries reported
+Date: 23 November 2026, 9.46pm (updated 26 November 2026, 4.44pm)
+Link: https://www.straitstimes.com/singapore/bus-catches-fire-in-braddell-road-causing-evening-rush-hour-jam-no-injuries-reported
+Summary: A bus engine compartment caught fire in Braddell Road on 23 November; SCDF was alerted at 6.55pm and put the fire out with one water jet. No injuries were reported and the cause is under investigation. Eight bus services were delayed by up to 50 minutes and two were diverted.
+SimplyGo: Yes — the delays were reported from a public transport status update on the SimplyGo app at 8.52pm.
+
+4. Faster charging, fewer apps: Tesla opens chargers to other EVs; SimplyGo rolls out search and pay
+Date: 25 October 2026, 5.00am (updated 25 October 2026, 10.14am)
+Link: https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay
+Summary: Tesla opened its four 250kW chargers at Dunearn Village to all EVs, charging non-Tesla drivers 63–91 cents per kWh, while its other 18 sites stay Tesla-only. SimplyGo rolled out search and payment for EV charging across six smaller operators, covering more than 1,100 points at 332 locations.
+SimplyGo: Yes — central to the story. SimplyGo lets EV drivers locate available charging points and pay across six operators (Busways, Busways Public, G. Tech, City Energy Go, MNL Asia and EV Mobility). Larger operators Charge+, CDG Energy, Shell Recharge and SP Mobility are not on the platform.
+
+5. SimplyGo fixes two-day pre-peak discount glitch that affected 210,000 journeys a day
+Date: 22 August 2026, 1.45pm (updated 22 August 2026, 5.37pm)
+Link: https://www.straitstimes.com/singapore/simplygo-fixes-two-day-pre-peak-discount-glitch-that-affected-210k-daily-journeys
+Summary: A configuration error meant pre-peak discounts were not applied to SimplyGo ez-link and bank-card transactions on 20–21 August, affecting about 210,000 journeys a day. SimplyGo fixed the error and says correct fares are now shown in the app.
+SimplyGo: Yes — central to the story. The faulty fares were SimplyGo transactions.
+
+6. Facial recognition fare payment trial at Punggol Coast MRT station for selected public officers
+Date: 4 August 2026, 7.50pm
+Link: https://www.straitstimes.com/singapore/transport/facial-recognition-fare-payment-trial-at-punggol-coast-mrt-station-for-selected-public-officers
+Summary: LTA is running a closed trial at Punggol Coast MRT station letting selected public officers pass a modified gantry by facial scan, with no plan to expand it and no disclosed duration or locations. It follows a 2018 hands-free trial.
+SimplyGo: Yes — trial passengers linked to SimplyGo cards can use facial scans; the article is tagged SimplyGo.
+
+7. 5 Singaporeans among 24 people injured after ferry hits pier in Bangkok
+Date: 14 December 2026, 8.43am (updated 14 December 2026, 8.55am)
+Link: https://www.straitstimes.com/asia/se-asia/5-singaporeans-among-24-people-injured-after-ferry-hits-pier-in-bangkok?ref=search-latest-headlines
+Summary: Twenty-four people, including five Singaporeans, were injured on 13 December after a ferry travelling from Sathorn Pier to IconSiam struck a pier. Thailand's Deputy Minister of Transport ordered an investigation.
+SimplyGo: No mention in the visible article text.
+
+8. 3 teenagers to be charged after allegedly stealing motorcycle in Sengkang
+Date: 13 December 2026, 11.38pm (updated 13 December 2026, 11.51pm)
+Link: https://www.straitstimes.com/singapore/3-teenagers-to-be-charged-after-allegedly-stealing-motorcycle-in-sengkang?ref=latest
+Summary: Three teenagers aged 16, 17 and 19 were to be charged after allegedly stealing a motorcycle in Sengkang. Police said a 61-year-old man reported it missing from a multi-storey carpark.
+SimplyGo: No mention in the visible article text.
+
+9. Shared membership database of Sgcarmart, MyCarForum compromised in cyberbreach
+Date: 13 December 2026, 5.30pm (updated 13 December 2026, 8.05pm)
+Link: https://www.straitstimes.com/singapore/shared-membership-database-of-sgcarmart-mycarforum-compromised-in-cyberbreach
+Summary: A shared membership database for car marketplace Sgcarmart and forum MyCarForum was compromised, with usernames, e-mail addresses and encrypted passwords among the data described.
+SimplyGo: No mention in the visible article text.
+
+10. Female cyclist dies after accident with rubbish truck in Woodlands
+Date: 13 December 2026, 4.19pm (updated 13 December 2026, 10.05pm)
+Link: https://www.straitstimes.com/singapore/female-cyclist-dies-after-accident-with-rubbish-truck-in-woodlands
+Summary: A 61-year-old female cyclist died after an accident with a rubbish truck in Woodlands on 12 December. The 47-year-old truck driver was assisting with investigations.
+SimplyGo: No mention in the visible article text.
+
+Notes: No article in the last 24 hours mentioning SimplyGo was found on the pages checked; ST search for “SimplyGo” sorted by newest showed the 7 December HelloRide article first, then 25 October, 22 August and 4 August articles. The list reaches back to 4 August 2026 to include the six most recent SimplyGo mentions in this list, which are placed first, followed by the four newest transport-relevant articles. Other transport-relevant articles in the last 24 hours that fall just outside the top 10 include the SIA Amsterdam–Singapore diversion to Istanbul on 13 December, 1.05pm. All dates are the “Published” date/time as shown on each article page, with “Updated” times added where the page shows them; a timezone was not shown on the pages checked today. Today's Transport listing and SimplyGo search showed variant titles for some older items (for example the 9 December EV charging article); the article-page titles verified on 8–12 December are retained above. Yesterday's items 7–10 drop out of the top 10.
