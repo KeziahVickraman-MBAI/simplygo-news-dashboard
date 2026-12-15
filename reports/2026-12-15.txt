@@ -1,0 +1,72 @@
+ST Transport — SimplyGo — Top 10 — 15 December 2026
+Date covered: 4 August – 15 December 2026
+Checked: The Straits Times public pages (straitstimes.com), 15 December 2026, about 8.57am–9.14am SGT. No sign-in, no paywall bypass. The Transport listing, Singapore “Latest headlines” list and ST search for “SimplyGo” sorted by newest were checked today; items 1–6 carry dates and summaries verified on their article pages on 8–12 December 2026, and items 7–10 were verified on their article pages today.
+
+Transport-relevant articles were published in the last 24 hours (14 December 9.00am to 15 December 9.00am), including an SIA Singapore–Dubai cancellation article early on 15 December and Parking.sg data breach, CTE accident, deregistered-car charge, Bugis accident arrest and Lakeside MRT station arrest articles on 14 December. None mentions SimplyGo in the visible text checked. The Transport section listing itself showed no article dated 12–15 December; its newest item was from 11 December. The four newest transport-relevant articles enter the top 10 at items 7–10.
+
+SIMPLYGO HIGHLIGHT
+No new SimplyGo mention in the last 24 hours. Six of the top 10 mention SimplyGo; ST search for “SimplyGo” sorted by newest showed the 7 December HelloRide article first, and the 9 December EV charging article is the most recent SimplyGo mention in this list.
+
+TOP 10
+
+1. EV charging operators tweak pricing to curb hogging of spaces, team up to expand network
+Date: 9 December 2026, 4.30pm (updated 9 December 2026, 10.15pm)
+Link: https://www.straitstimes.com/singapore/transport/ev-charging-operators-tweak-pricing-to-curb-hogging-of-spaces-team-up-to-expand-network
+Summary: CDG Energy introduced a $15 minimum spend and off-peak pricing to stop drivers occupying chargers after charging, while operators expand through roaming deals, including a CDG Energy–Go agreement from 4 December. The article also notes SimplyGo's EV charging service, launched in October, which aggregates chargers across six operators.
+SimplyGo: Yes — the article notes SimplyGo's EV charging service, launched in October, which aggregates chargers across six independent operators, letting users locate and charge without using separate apps.
+
+2. SimplyGo app can now be used to search and pay for HelloRide bicycles
+Date: 7 December 2026, 6.00pm (updated 7 December 2026, 10.05pm)
+Link: https://www.straitstimes.com/singapore/transport/now-you-can-use-simplygo-app-to-search-and-pay-for-helloride-bicycles
+Summary: HelloRide bicycles can now be rented through the SimplyGo app, letting users locate nearby bikes and pay with ez-link or concession cards. Users must link their SimplyGo account with HelloRide via "Services" and "Partners" before searching for and unlocking bikes. SimplyGo is a wholly owned subsidiary of the Land Transport Authority.
+SimplyGo: Yes — central to the story. The SimplyGo app is the subject.
+
+3. Bus catches fire in Braddell Road, causing evening rush-hour jam; no injuries reported
+Date: 23 November 2026, 9.46pm (updated 26 November 2026, 4.44pm)
+Link: https://www.straitstimes.com/singapore/bus-catches-fire-in-braddell-road-causing-evening-rush-hour-jam-no-injuries-reported
+Summary: A bus engine compartment caught fire in Braddell Road on 23 November; SCDF was alerted at 6.55pm and put the fire out with one water jet. No injuries were reported and the cause is under investigation. Eight bus services were delayed by up to 50 minutes and two were diverted.
+SimplyGo: Yes — the delays were reported from a public transport status update on the SimplyGo app at 8.52pm.
+
+4. Faster charging, fewer apps: Tesla opens chargers to other EVs; SimplyGo rolls out search and pay
+Date: 25 October 2026, 5.00am (updated 25 October 2026, 10.14am)
+Link: https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay
+Summary: Tesla opened its four 250kW chargers at Dunearn Village to all EVs, charging non-Tesla drivers 63–91 cents per kWh, while its other 18 sites stay Tesla-only. SimplyGo rolled out search and payment for EV charging across six smaller operators, covering more than 1,100 points at 332 locations.
+SimplyGo: Yes — central to the story. SimplyGo lets EV drivers locate available charging points and pay across six operators (Busways, Busways Public, G. Tech, City Energy Go, MNL Asia and EV Mobility). Larger operators Charge+, CDG Energy, Shell Recharge and SP Mobility are not on the platform.
+
+5. SimplyGo fixes two-day pre-peak discount glitch that affected 210,000 journeys a day
+Date: 22 August 2026, 1.45pm (updated 22 August 2026, 5.37pm)
+Link: https://www.straitstimes.com/singapore/transport/simplygo-fixes-two-day-pre-peak-discount-glitch-that-affected-210000-journeys-a-day
+Summary: A configuration error meant pre-peak discounts were not applied to SimplyGo ez-link and bank-card transactions on 20–21 August, affecting about 210,000 journeys a day. SimplyGo fixed the error and says correct fares are now shown in the app.
+SimplyGo: Yes — central to the story. The faulty fares were SimplyGo transactions.
+
+6. Facial recognition fare payment trial at Punggol Coast MRT station for selected public officers
+Date: 4 August 2026, 7.50pm
+Link: https://www.straitstimes.com/singapore/transport/facial-recognition-fare-payment-trial-at-punggol-coast-mrt-station-for-selected-public-officers
+Summary: LTA is running a closed trial at Punggol Coast MRT station letting selected public officers pass a modified gantry by facial scan, with no plan to expand it and no disclosed duration or locations. It follows a 2018 hands-free trial.
+SimplyGo: Yes — trial passengers linked to SimplyGo cards can use facial scans; the article is tagged SimplyGo.
+
+7. SIA extends Singapore-Dubai flight cancellations to March 2027
+Date: 15 December 2026, 12.03am (updated 15 December 2026, 12.27am)
+Link: https://www.straitstimes.com/singapore/sia-extends-singapore-dubai-flight-cancellations-to-march-27-2027
+Summary: SIA extended Singapore–Dubai flight cancellations to 27 March 2027, with related disruption to some Europe destinations linked to the Middle East conflict.
+SimplyGo: No mention in the visible article text.
+
+8. Over 47,800 Parking.sg session records accessed in data breach; personal, payment details safe
+Date: 14 December 2026, 10.46pm (updated 15 December 2026, 12.24am)
+Link: https://www.straitstimes.com/singapore/over-47800-parking-sg-session-records-accessed-in-data-breach-personal-payment-details-safe
+Summary: More than 47,800 Parking.sg session records were accessed, affecting motorists with a session between midnight and 7.59pm on 12 December; personal and payment details were reported safe.
+SimplyGo: No mention in the visible article text.
+
+9. Driver taken to hospital after multi-vehicle accident on CTE leaves car on its side
+Date: 14 December 2026, 6.05pm (updated 14 December 2026, 6.27pm)
+Link: https://www.straitstimes.com/singapore/driver-taken-to-hospital-after-multi-vehicle-accident-on-cte-leaves-car-on-its-side
+Summary: A woman driver was taken to hospital after a multi-vehicle accident on the CTE that left a car on its side and disrupted traffic.
+SimplyGo: No mention in the visible article text.
+
+10. Man charged over driving deregistered car in Woodlands on 11 occasions in two months
+Date: 14 December 2026, 2.39pm (updated 14 December 2026, 2.55pm)
+Link: https://www.straitstimes.com/singapore/courts-crime/man-charged-for-driving-deregistered-car-in-woodlands-on-11-occasions-in-two-months
+Summary: A man was charged over allegedly driving a deregistered car in Woodlands 11 times over two months.
+SimplyGo: No mention in the visible article text.
+
+Notes: No article in the last 24 hours mentioning SimplyGo was found on the pages checked; ST search for “SimplyGo” sorted by newest showed the 7 December HelloRide article first, then 25 October, 22 August and 4 August articles. The list reaches back to 4 August 2026 to include the six most recent SimplyGo mentions in this list, which are placed first, followed by the four newest transport-relevant articles. Other transport-relevant articles in the last 24 hours that fall just outside the top 10 include the Bugis accident arrest on 14 December, 1.10pm, and the arrest near Lakeside MRT station on 14 December, 10.58am. All dates are the “Published” date/time as shown on each article page, with “Updated” times added where the page shows them; a timezone was not shown on the pages checked today. Yesterday's items 7–10 drop out of the top 10.
