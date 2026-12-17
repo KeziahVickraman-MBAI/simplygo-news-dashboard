@@ -1,0 +1,72 @@
+ST Transport — SimplyGo — Top 10 — 17 December 2026
+Date covered: 4 August – 16 December 2026
+Checked: The Straits Times public pages (straitstimes.com), 17 December 2026, about 8.56am SGT onwards. No sign-in, no paywall bypass. Browser search for SimplyGo and recent Singapore transport news was checked today, and the newest articles below were opened on their public article pages; items 1–6 carry dates verified on their article pages in earlier runs this month.
+
+Transport-relevant articles were published in the last 24 hours (16 December 9.00am to 17 December 9.00am), including LTA low-carbon materials, an MRT outfit confrontation and a Tuas pile-up, all dated 16 December. None mentions SimplyGo in the visible text checked.
+
+SIMPLYGO HIGHLIGHT
+No new SimplyGo mention in the last 24 hours. Six of the top 10 mention SimplyGo; the most recent SimplyGo mention in this list is the 9 December EV charging article, and the most recent SimplyGo-centred article is the 7 December HelloRide piece.
+
+TOP 10
+
+1. EV charging operators tweak pricing to curb lot hogging, team up to expand network
+Date: 9 December 2026, 4.30pm (updated 9 December 2026, 10.15pm)
+Link: https://www.straitstimes.com/singapore/transport/ev-charging-operators-tweak-pricing-to-curb-lot-hogging-team-up-with-each-other-to-expand-network
+Summary: CDG Energy introduced a $15 minimum spend at some chargers between 10pm and 2am and operators are tweaking pricing to curb hogging and encourage off-peak charging, while expanding through roaming deals, including a CDG Energy–Go by City Energy partnership launched on 4 December.
+SimplyGo: Yes — the article notes SimplyGo's EV charging service, launched in October, which aggregates chargers across six independent operators, letting users locate and charge without using separate apps.
+
+2. SimplyGo app can now be used to search and pay for HelloRide bicycles
+Date: 7 December 2026, 6.00pm (updated 7 December 2026, 10.05pm)
+Link: https://www.straitstimes.com/singapore/transport/now-you-can-use-simplygo-app-to-search-and-pay-for-helloride-bicycles
+Summary: HelloRide bicycles can now be rented through the SimplyGo app, letting users locate nearby bikes and pay with ez-link or concession cards. Users must link their SimplyGo account with HelloRide via "Services" and "Partners" before searching for and unlocking bikes. SimplyGo is a wholly owned subsidiary of the Land Transport Authority.
+SimplyGo: Yes — central to the story. The SimplyGo app is the subject.
+
+3. Bus catches fire in Braddell Road, causing evening rush-hour jam; no injuries reported
+Date: 23 November 2026, 9.46pm (updated 26 November 2026, 4.44pm)
+Link: https://www.straitstimes.com/singapore/bus-catches-fire-in-braddell-road-causing-evening-rush-hour-jam-no-injuries-reported
+Summary: A bus engine compartment caught fire in Braddell Road on 23 November; SCDF was alerted at 6.55pm and put the fire out with one water jet. No injuries were reported and the cause is under investigation. Eight bus services were delayed by up to 50 minutes and two were diverted.
+SimplyGo: Yes — the delays were reported from a public transport status update on the SimplyGo app at 8.52pm.
+
+4. Faster charging, fewer apps: Tesla opens chargers to other EVs; SimplyGo rolls out search and pay
+Date: 25 October 2026, 5.00am (updated 25 October 2026, 10.14am)
+Link: https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay
+Summary: Tesla opened its four 250kW chargers at Dunearn Village to all EVs, charging non-Tesla drivers 63–91 cents per kWh, while its other 18 sites stay Tesla-only. SimplyGo rolled out search and payment for EV charging across six smaller operators, covering more than 1,100 points at 332 locations.
+SimplyGo: Yes — central to the story. SimplyGo lets EV drivers locate available charging points and pay across six operators (Busways, Busways Public, G. Tech, City Energy Go, MNL Asia and EV Mobility). Larger operators Charge+, CDG Energy, Shell Recharge and SP Mobility are not on the platform.
+
+5. SimplyGo fixes two-day pre-peak discount glitch that affected 210,000 journeys a day
+Date: 22 August 2026, 1.45pm (updated 22 August 2026, 5.37pm)
+Link: https://www.straitstimes.com/singapore/transport/simplygo-fixes-two-day-pre-peak-discount-glitch-that-affected-210000-journeys-a-day
+Summary: A configuration error meant pre-peak discounts were not applied to SimplyGo ez-link and bank-card transactions on 20–21 August, affecting about 210,000 journeys a day. SimplyGo fixed the error and says correct fares are now shown in the app.
+SimplyGo: Yes — central to the story. The faulty fares were SimplyGo transactions.
+
+6. Facial recognition fare payment trial at Punggol Coast MRT station for selected public officers
+Date: 4 August 2026, 7.50pm
+Link: https://www.straitstimes.com/singapore/transport/facial-recognition-fare-payment-trial-at-punggol-coast-mrt-station-for-selected-public-officers
+Summary: LTA is running a closed trial at Punggol Coast MRT station letting selected public officers pass a modified gantry by facial scan, with no plan to expand it and no disclosed duration or locations. It follows a 2018 hands-free trial.
+SimplyGo: Yes — trial passengers linked to SimplyGo cards can use facial scans; the article is tagged SimplyGo.
+
+7. LTA to use more eco-friendly materials in building of transport infrastructure
+Date: 16 December 2026 (time not shown on the public article page checked)
+Link: https://www.straitstimes.com/singapore/transport/lta-to-use-more-eco-friendly-materials-in-building-of-transport-infrastructure
+Summary: LTA will use more environmentally friendly and recycled materials in building and maintaining transport infrastructure, including low-carbon concrete in first-phase Cross Island Line stations that cuts carbon intensity by 20% on average. The agency also aims for half of public buses to be electric by 2030, with 480 electric buses now and another 660 slated for delivery by end-2027.
+SimplyGo: No mention in the visible article text.
+
+8. Woman assisting with police probe after berating MRT riders over outfits, hitting alarm
+Date: 16 December 2026 (time not shown on the public article page checked)
+Link: https://www.straitstimes.com/singapore/woman-63-assisting-with-police-probe-after-berating-mrt-riders-over-outfits-hitting-alarm
+Summary: A 63-year-old woman is assisting with police investigations after she berated two female passengers over their outfits and pressed a train's emergency button at Yishun MRT station on 14 December. Police are investigating public nuisance and intentionally causing harassment; misusing an MRT emergency device can draw a fine of up to $5,000.
+SimplyGo: No mention in the visible article text.
+
+9. 11 taken to hospital after four-vehicle pile-up in Tuas
+Date: 16 December 2026 (time not shown on the public article page checked)
+Link: https://www.straitstimes.com/singapore/11-taken-to-hospital-after-four-vehicle-pile-up-in-tuas
+Summary: Eleven people were taken conscious to hospital after a 15 December accident in Tuas involving a tipper truck, a lorry and two minibuses. Seven were taken to National University Hospital and four to Ng Teng Fong General Hospital; police investigations are ongoing.
+SimplyGo: No mention in the visible article text.
+
+10. What happens behind the scenes before a new MRT interchange station opens
+Date: 16 December 2026, 4.00am (updated: not shown)
+Link: https://www.straitstimes.com/singapore/transport/what-happens-behind-the-scenes-before-a-new-mrt-interchange-station-opens
+Summary: SMRT staff at the upcoming Sungei Bedok interchange station, which opens on 26 December, spent 10 weeks practising emergency scenarios daily, from lift faults to station blackouts and fires. Sungei Bedok and Bedok South form the fifth stage of the Thomson-East Coast Line, and Sungei Bedok is shared with the Downtown Line.
+SimplyGo: No mention in the visible article text.
+
+Notes: No article in the last 24 hours mentioning SimplyGo was found on the pages checked. The list reaches back to 4 August 2026 to include the six most recent SimplyGo mentions in this list, which are placed first, followed by four transport-relevant articles dated 16 December 2026. Other recent transport-relevant articles just outside the top 10 include LTA's cyclist enforcement operations (15 December) and extended Christmas and New Year bus and train services (11 December), neither mentioning SimplyGo in the visible text checked.
